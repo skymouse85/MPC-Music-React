@@ -12,7 +12,7 @@ const discItems = [
         record_Title: 'Tough Town',
         record_URL: 'https://levitatortrio.bandcamp.com/album/tough-town',
         classification: 'leader',
-        release_date: new Date('12/6/2024'),
+        release_date: new Date('9/18/2026'),
         image_URL: require('../srcAssets/images/ToughTown.jpg')
     },
     {
