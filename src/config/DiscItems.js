@@ -8,6 +8,30 @@ const discItems = [
         image_URL: require('../srcAssets/images/LostShapes.jpg')
     },
     {
+        artist: 'Levitator Trio',
+        record_Title: 'Tough Town',
+        record_URL: 'https://levitatortrio.bandcamp.com/album/tough-town',
+        classification: 'leader',
+        release_date: new Date('12/6/2024'),
+        image_URL: require('../srcAssets/images/ToughTown.jpg')
+    },
+    {
+        artist: 'Lisa Mezzacappa 5(ish)',
+        record_Title: 'othrwrldly',
+        record_URL: 'https://lisamezzacappa.bandcamp.com/album/othrwrldly',
+        classification: 'sideman',
+        release_date: new Date('2/20/2026'),
+        image_URL: require('../srcAssets/images/otherWorldlyCover.avif')
+    },
+    {
+        artist: 'Nathan Clevenger Group',
+        record_Title: 'Astrolabe',
+        record_URL: 'https://nathanclevenger.bandcamp.com/album/astrolabe',
+        classification: 'sideman',
+        release_date: new Date('11/7/2025'),
+        image_URL: require('../srcAssets/images/astrolabeCover.jpg')
+    },
+    {
         artist: 'Rob Shelton',
         record_Title: 'Hibernation Wakeup',
         record_URL: 'https://robshelton.bandcamp.com/album/hibernation-wakeup',
